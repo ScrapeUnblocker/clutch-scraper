@@ -1,7 +1,7 @@
 # Clutch Scraper
 
 [![CI](https://github.com/ScrapeUnblocker/clutch-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/ScrapeUnblocker/clutch-scraper/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Powered by ScrapeUnblocker](https://img.shields.io/badge/powered%20by-ScrapeUnblocker-ff6a00)](https://scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos)
 
@@ -34,7 +34,7 @@ cd clutch-scraper
 pip install .
 ```
 
-Python 3.9 or newer. Runtime dependencies: the official [`scrapeunblocker`](https://pypi.org/project/scrapeunblocker/) SDK and `beautifulsoup4`.
+Python 3.11 or newer. Runtime dependencies: the official [`scrapeunblocker`](https://pypi.org/project/scrapeunblocker/) SDK and `beautifulsoup4`.
 
 Get an API key at [scrapeunblocker.com](https://scrapeunblocker.com/?utm_source=github&utm_medium=integration&utm_campaign=example-repos) and put it in the environment (or copy `.env.example` to `.env` and load it your usual way):
 

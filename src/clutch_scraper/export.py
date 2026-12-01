@@ -89,7 +89,7 @@ def to_table(items: Any, columns: Sequence[str] | None = None, width: int = 40) 
     body = [tuple(_short(_text(row.get(c)), width) for c in header) for row in rows]
     table = [header, *body]
     widths = [max(len(r[i]) for r in table) for i in range(len(header))]
-    lines = ["  ".join(c.ljust(w) for c, w in zip(r, widths)).rstrip() for r in table]
+    lines = ["  ".join(c.ljust(w) for c, w in zip(r, widths, strict=True)).rstrip() for r in table]
     return "\n".join(lines) + "\n"
 
 

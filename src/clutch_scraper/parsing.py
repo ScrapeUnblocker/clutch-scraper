@@ -563,7 +563,7 @@ def _verification(section: Tag | None) -> dict[str, dict[str, str]]:
         title = text_of(table.select_one(".profile-verification__table-title")) or "Details"
         cells = [text_of(td) for td in table.find_all("td")]
         rows = {}
-        for label, value in zip(cells[0::2], cells[1::2]):
+        for label, value in zip(cells[0::2], cells[1::2], strict=False):
             if label and value:
                 rows[label] = value
         if rows:
